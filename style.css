@@ -1,0 +1,537 @@
+.registerBtn {
+    background-color: #4CAF4F;
+    border: 1px solid #4CAF4F;
+    height: 40px;
+    width: 182;
+    color: #fff;
+    border-radius: 5.95px;
+    left: 1178px;
+    top: 87px;
+}
+
+.registerBtn:hover {
+    background-color: #75BF7A !important;
+    color: #fff;
+}
+
+.navbar-nav {
+    gap: 20.71px;
+}
+
+.navbar a {
+    color: #000000;
+}
+
+.app {
+    color: #000000;
+    letter-spacing: 0%;
+    size: 60.73px !important;
+    font-weight: 900;
+    line-height: 61.91px;
+}
+
+.color {
+    color: #9E9DA2;
+    letter-spacing: 0%;
+    line-height: 28px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.download {
+    background-color: #000000;
+    border: 1px solid#000000;
+    height: 49.49px;
+    width: 168.25px;
+    color: #fff;
+    border-radius: 2.78px;
+
+}
+
+.download:hover {
+    background-color: #000000 !important;
+    color: #fff;
+}
+
+.flex {
+    flex-wrap: wrap !important;
+}
+
+.pic {
+    background-color: #f9f9f9;
+    margin-top: 95px !important;
+}
+
+.green {
+    background-color: #75BF7A;
+    flex-wrap: wrap;
+}
+
+.white {
+    color: #ffffff;
+    width: 246px;
+    height: 56px;
+    top: 952px;
+    left: 152px;
+    font-weight: 600;
+    font-style: bold;
+    line-height: 25px;
+    letter-spacing: 0%;
+    margin-left: 100px !important;
+    font-size: 25px;
+}
+
+.enter {
+    width: 25;
+}
+
+.form input {
+    height: 57px;
+    width: 319px;
+    border-radius: 4.39px;
+  
+    border: 1px solid #ffffff;
+    margin-left: 250px !important;
+    flex-wrap: wrap;
+}
+
+.apply {
+    height: 57px;
+    width: 319px;
+    border-radius: 4.39px;
+    border: 1px solid #000000;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.how {
+    color: #000000;
+    font-weight: 800 !important;
+    font-weight: 900 !important;
+    size: 46.39px;
+}
+
+.hows {
+    color: #75BF7A;
+    font-weight: 800 !important;
+    font-weight: 900 !important;
+    size: 46.39px;
+
+}
+
+.margin {
+    margin-top: -50px !important;
+}
+
+.big-circle {
+    width: 360px;
+    height: 360px;
+    background: #5AB45A;
+    border-radius: 50%;
+}
+
+.benefit-number {
+    display: inline-block;
+    width: 38px;
+    height: 38px;
+    line-height: 38px;
+    background: #5AB45A;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 5px;
+
+
+}
+
+.circle-img-mobile {
+    width: 200px;
+    height: 450px;
+    margin-top: -50px;
+    display: none;
+}
+
+.blacks {
+    position: absolute;
+    margin-top: -65px;
+
+}
+
+.blacks {
+    position: absolute;
+    margin-top: -65px;
+
+}
+
+.two {
+    color: #5AB45A;
+    position: absolute;
+    margin-top: -47px;
+    margin-left: 25px;
+}
+
+.twoo {
+    color: #5AB45A;
+    position: absolute;
+    margin-left: 348px;
+    margin-top: -47px;
+}
+
+.post {
+    color: #000000;
+    size: 22px;
+    font-weight: bolder;
+    font-size: 800;
+}
+
+.benefits {
+    background-color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.one {
+    color: #75BF7A;
+    font-weight: 500 !important;
+    font-weight: 900 !important;
+    size: 46.39px;
+    line-height: 118.8px;
+    font-size: 92px;
+}
+
+.hours {
+    color: #000000;
+    line-height: 22.5px;
+    size: 33.94px;
+    font-weight: 600;
+    font-size: 24px;
+    position: absolute;
+    margin-left: 75px;
+    margin-top: 30px;
+}
+
+.you {
+    position: absolute;
+    margin-top: 150px;
+}
+
+.cycle img {
+    margin-left: 180px;
+}
+
+.index img {
+
+
+    width: 320px !important;
+    height: 590px !important;
+    z-index: -1 !important;
+
+}
+
+.margins {
+    position: absolute;
+    margin-left: 190px;
+    background-color: #ffffff;
+    width: 52%;
+    height: 210px;
+    border-radius: 10px;
+    margin-top: 50px;
+
+
+
+}
+
+.margins img {
+    width: 230px !important;
+    height: 190px !important;
+    margin-bottom: 550px !important;
+
+}
+
+.gold {
+    display: flex;
+    justify-content: center;
+}
+
+.earnings {
+    position: absolute;
+    margin-left: 650px;
+    margin-top: 60px;
+}
+
+.by {
+    color: #000000;
+    font-weight: 600px;
+    font-size: 33.94px;
+}
+
+.yous {
+    position: absolute;
+    margin-top: 108px;
+}
+
+.earn {
+    position: absolute;
+    margin-top: 108px;
+    margin-left: 15px;
+}
+
+.marginss {
+    position: absolute;
+    margin-left: 190px;
+    background-color: #ffffff;
+    width: 52%;
+    height: 210px;
+    border-radius: 10px;
+    margin-top: -350px;
+    background-color: #ffffff;
+    margin-bottom: -50px !important;
+
+
+}
+
+.marginsss img {
+    width: 230px !important;
+    height: 190px !important;
+    margin-left: 560px;
+    margin-bottom: 30px;
+    margin-top: -125px;
+
+}
+
+.group {
+    background-color: #ffffff;
+    height: 253px;
+
+}
+
+.be {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.our {
+    color: #272042;
+    line-height: 100%;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.park {
+    color: #8B8BA5;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 992px) {
+    .navbar-nav li {
+        text-align: center;
+    }
+
+
+
+}
+@media (max-width: 992px) {
+
+    .benefits {
+        flex-direction: column !important;
+        text-align: center !important;
+    }
+
+   
+    .benefits .one,
+    .benefits .hours,
+    .benefits .you,
+    .benefits .cycle {
+        text-align: center !important;
+        margin: 10px auto !important;
+    }
+
+    .benefits .cycle img {
+        margin: 20px auto !important;
+        display: block;
+    }
+
+    .index {
+        display: flex;
+        flex-direction: column;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    
+    .margins,
+    .marginss {
+        position: static !important;
+        margin: 0 auto !important;
+        padding: 10px 0;
+        width: 90% !important;
+    }
+
+    .margins img,
+    .marginsss img {
+        margin: 20px auto !important;
+        display: block;
+    }
+
+    
+    .earnings,
+    .d-flex {
+        justify-content: center !important;
+        text-align: center !important;
+        position: static !important;
+        margin: 0 auto !important;
+        flex-direction: column !important;
+    }
+    .mob{
+        display: none !important;
+    }
+    .yous{
+        display: none !important;
+    }
+    .you{
+        display: none !important;
+    }
+    .hours{
+        display: none !important;
+    }
+    .earn{
+        display: none !important;
+    }
+    .none{
+        display: none !important;
+    }
+}
+
+
+
+@media only screen and (max-width: 1385px) {
+    .green input {
+        display: none;
+    }
+
+    .green p {
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media only screen and (max-width: 1400px) {
+    .benefit-box {
+        text-align: center;
+        display: none !important;
+    }
+
+    .circle-img-mobile {
+        width: 160px !important;
+        height: 370px !important;
+        display: flex;
+        margin-left: 100px;
+
+    }
+
+    .green {
+        flex-direction: column;
+
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .green p {
+        text-align: center;
+    }
+}
+@media (max-width: 1093px) {
+
+  
+    .heroRow {
+        flex-direction: column-reverse !important;
+        text-align: center;
+    }
+
+  
+    .heroRow .col-5 {
+        width: 100% !important;
+        display: flex;
+        justify-content: center !important;
+        margin-bottom: 20px;
+    }
+
+    .heroRow .col-7 {
+        width: 100% !important;
+        text-align: center !important;
+        display: flex;
+        justify-content: center;
+    }
+    .leftHero button {
+        display: block;
+        margin: 10px auto;
+    }
+}
+@media (max-width: 1093px) {
+    .green {
+        flex-direction: column !important;
+        text-align: center !important;
+        padding: 30px 10px;
+    }
+    .green .col-3,
+    .green .col-5,
+    .green .col-4 {
+        width: 100% !important;
+        display: flex;
+        justify-content: center !important;
+        margin-bottom: 15px;
+    }
+    .green input {
+        margin: 0 auto !important;
+        width: 90% !important;
+    }
+    .apply {
+        margin: 0 auto !important;
+        width: 90% !important;
+    }
+    .p-5.d-flex {
+        text-align: center !important;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .p-5.d-flex h1,
+    .p-5.d-flex .tere {
+        text-align: center !important;
+        display: inline-block !important;
+    }
+    .margin p {
+        text-align: center !important;
+        width: 100% !important;
+    }
+    .be{
+        margin-top: 350px !important;
+    }
+    .ours{
+        display: none !important;
+    }
+    .download  {
+      display: none;
+    }
+     body {
+    overflow-x: hidden !important;}
+}
